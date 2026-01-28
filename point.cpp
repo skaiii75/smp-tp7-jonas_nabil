@@ -10,5 +10,6 @@ double point::getY(){
 }
 
 void point::translater(point P){
-    
+    this->x += P.getX();
+    this->y += P.getY();
 }

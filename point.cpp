@@ -3,8 +3,12 @@
 using namespace std;
 
 double point::getX(){
-    return x;
+    return this->x;
 }
 double point::getY(){
-    return y;
+    return this->y;
+}
+
+void point::translater(point P){
+    
 }

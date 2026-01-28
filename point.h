@@ -15,6 +15,8 @@ public:
     void translater(point P);
     void translater(double x, double y);
 
+
+    void origin(point P);
 };
 
 #endif
